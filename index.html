@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050306">
+  <meta name="description" content="Our Little Story — A special anniversary moment.">
+  <title>Our Little Story | Anniversary Card</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&family=Prompt:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <div id="petalLayer" class="petal-layer" aria-hidden="true"></div>
+
+  <main>
+    <section id="introScene" class="scene intro-scene active" aria-label="Introduction">
+      <div class="intro-content">
+        <span class="eyebrow intro-eyebrow"></span>
+        <h1>ช่วงเวลา<span>พิเศษ</span></h1>
+        <p>เรื่องราวของเรา</p>
+        <button id="startButton" class="primary-button" type="button">
+          <span>แตะปุ่ม</span><span class="button-arrow" aria-hidden="true"></span>
+        </button>
+        <div class="intro-footnote">26 · 12 · 2026</div>
+      </div>
+    </section>
+
+    <section id="roseScene" class="scene rose-scene" aria-label="Pixel rose">
+      <canvas id="artCanvas" aria-hidden="true"></canvas>
+      <button id="roseTap" class="rose-tap" type="button" disabled aria-label="แตะดอกไม้">
+        <span class="sr-only">แตะดอกไม้</span>
+      </button>
+      <p id="roseHint" class="rose-hint">แตะดอกไม้ 🌹</p>
+      <div class="scene-caption">ดอกไม้สำหรับเธอ</div>
+    </section>
+
+    <section id="cardScene" class="scene card-scene" aria-label="Anniversary card">
+      <div class="card-stage">
+        <div class="anniversary-card" id="anniversaryCard">
+          <div class="card-corner corner-tl">✦</div><div class="card-corner corner-tr">✦</div>
+          <div class="card-corner corner-bl">✦</div><div class="card-corner corner-br">✦</div>
+          <div class="card-floral floral-left" aria-hidden="true">❀</div>
+          <div class="card-floral floral-right" aria-hidden="true">✿</div>
+          <div class="card-inner">
+            <span class="card-kicker">HAPPY ANNIVERSARY</span>
+            <div class="card-rule"><span>♥</span></div>
+            <h2>Our Little<br><em>Forever</em></h2>
+            <p id="pixelMessage" class="pixel-message">สุขสันต์วันครบรอบนะงับ ขอบคุณที่คอยอยู่เคียงข้างกันและดูแลกันมาตลอด อยู่ด้วยกันแบบนี้ไปนานๆน้าา จุ๊บๆ</p>
+            <div class="card-date">26.12.2026</div>
+          </div>
+        </div>
+        <p class="card-caption">การ์ดใบเล็กๆ ที่เต็มไปด้วยความรัก</p>
+      </div>
+    </section>
+
+    <section id="storySection" class="content-section story-section">
+      <div class="section-heading reveal">
+        <span class="eyebrow">เรื่องราว</span>
+        <h2>ของ<em>เรา</em></h2>
+        <p>ทุกช่วงเวลาเล็กๆ นำพาเรามาถึงจุดนี้</p>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">สิงหาคม 2025</div>
+          <div class="timeline-card"><span class="timeline-number">01</span><h3>การพบกันครั้งแรก</h3><p>เรารู้จักกันครั้งเเรกในเกมฟีฟายยย หลังจากนั่นก็ได้เล่นด้วยกันมาเกือบทุกวันพากันดันเรงค์ ไปด้วย</p></div>
+        </article>
+        <article class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">7 กันยายน 2025</div>
+          <div class="timeline-card"><span class="timeline-number">02</span><h3>เริ่มความสัมพันธ์</h3><p>เป็นช่วงที่เราเริ่มคุยกันเแบบจริงจัง พูดกันในเรื่องๆ และคอยอยู่เป็นเพื่อนเวลาที่ต่างฝ่ายมีเรื่องทุกใจ เเละหลังจากนั่นก็คุยกันเรื่อยๆกันตลอดมา ถึงบางครั้งจะมีหายกันไปบ้าง
+          </p></div>
+        </article>
+        <article class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">26 ตุลาคม 2026</div>
+          <div class="timeline-card"><span class="timeline-number">03</span><h3>วันสำคัญ</h3><p>เป็นวันที่มีความสุขมั๊กมากกกก</p><p class="timeline-note">เป้นวันที่เราได้คบกานนนนนน</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="letterSection" class="content-section letter-section">
+      <div class="section-heading reveal">
+        <span class="eyebrow"></span>
+        <h2>จดหมายกวนตรีน<em>จากไม้</em></h2>
+        <p>ข้อความใหญ่ๆที่ผนึกด้วยความกวนตรีน</p>
+      </div>
+      <button id="envelopeButton" class="envelope-button reveal" type="button" aria-expanded="false" aria-label="เปิดจดหมาย">
+        <span class="envelope-letter"><span>รักนะครับบ รักเธอที่สูดดดดดดด จุ๊บๆ จากคนไม่เต็ม</span></span>
+        <span class="envelope-back"></span>
+        <span class="envelope-front"></span>
+        <span class="envelope-flap"></span>
+        <span class="envelope-seal">♥</span>
+      </button>
+      <p class="envelope-instruction">TAP TO OPEN</p>
+    </section>
+
+    <section id="counterSection" class="content-section counter-section">
+      <div class="counter-glow" aria-hidden="true"></div>
+      <div class="section-heading reveal">
+        <span class="eyebrow"></span>
+        <h2>เวลาที่คบกับ<em>เธอ</em></h2>
+        <p>วันจันทร์ 26 ตุลาคม 2026</p>
+      </div>
+      <div class="counter reveal" aria-label="Relationship duration">
+        <div class="counter-unit"><strong id="days">0</strong><span>วันน</span></div>
+        <div class="counter-separator">:</div>
+        <div class="counter-unit"><strong id="hours">00</strong><span>ชัวโมงง</span></div>
+        <div class="counter-separator">:</div>
+        <div class="counter-unit"><strong id="minutes">00</strong><span>นาทีม</span></div>
+        <div class="counter-separator">:</div>
+        <div class="counter-unit"><strong id="seconds">00</strong><span>วินาทีม</span></div>
+      </div>
+    </section>
+
+    <section id="endingSection" class="ending-section">
+      <div class="ending-stars" aria-hidden="true">✦　·　✧　·　✦</div>
+      <p class="eyebrow"></p>
+      <h2>พื้นที่สำหรับบ<em>เรื่องราวต่อไป...</em></h2>
+      <div class="ending-heart">♡</div>
+    </section>
+  </main>
+
+  <button id="musicToggle" class="music-toggle" type="button" aria-label="เปิดเพลง" title="Music">
+    <span class="music-icon">♫</span><span id="musicLabel">MUSIC OFF</span>
+  </button>
+ <div id="spotifyPlayer" class="spotify-player">
+  <iframe
+    src="https://open.spotify.com/embed/track/1HNkqx9Ahdgi1Ixy2xkKkL?utm_source=generator"
+    width="100%"
+    height="152"
+    frameborder="0"
+    allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+    loading="lazy">
+  </iframe>
+</div>
